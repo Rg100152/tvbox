@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="tvbox desktop interface preview">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07131b"/>
+      <stop offset="100%" stop-color="#04080c"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#00a8e8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00a8e8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="720" fill="#080b0f"/>
+  <rect x="18" y="18" width="1164" height="684" rx="12" fill="#121212" stroke="#00a8e8" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="42" cy="42" r="5" fill="#ef4444"/>
+  <circle cx="60" cy="42" r="5" fill="#eab308"/>
+  <circle cx="78" cy="42" r="5" fill="#22c55e"/>
+
+  <!-- header -->
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="104" y="50" font-size="22" font-weight="bold" fill="#00a8e8">tvbox</text>
+    <text x="170" y="49" font-size="13" fill="#94a3b8">— Free-to-Air Live TV</text>
+    <rect x="1010" y="30" width="144" height="24" rx="12" fill="#1e1e1e"/>
+    <text x="1082" y="46" font-size="11" font-weight="bold" text-anchor="middle" fill="#00a8e8">By Raj Gautam</text>
+
+    <rect x="38" y="66" width="216" height="28" rx="5" fill="#1e1e1e" stroke="#334155"/>
+    <text x="50" y="85" font-size="12" fill="#64748b">🔍 Search channels...</text>
+    <rect x="266" y="66" width="128" height="28" rx="5" fill="#1e1e1e" stroke="#334155"/>
+    <text x="278" y="85" font-size="12" fill="#f1f5f9">All Categories ▾</text>
+    <rect x="404" y="66" width="88" height="28" rx="14" fill="#00a8e8" fill-opacity="0.16"/>
+    <text x="448" y="84" font-size="11" font-weight="bold" text-anchor="middle" fill="#00a8e8">1284 Live</text>
+    <rect x="504" y="66" width="126" height="28" rx="5" fill="#1e1e1e" stroke="#334155"/>
+    <text x="514" y="85" font-size="11" fill="#94a3b8">CH # [ 001 ] Go</text>
+    <rect x="642" y="66" width="102" height="28" rx="5" fill="#243447"/>
+    <text x="693" y="85" font-size="11" font-weight="bold" text-anchor="middle" fill="#f1f5f9">+ Add M3U</text>
+    <rect x="754" y="66" width="110" height="28" rx="5" fill="#243447"/>
+    <text x="809" y="85" font-size="11" font-weight="bold" text-anchor="middle" fill="#f1f5f9">↻ Refresh</text>
+  </g>
+
+  <!-- sidebar -->
+  <rect x="30" y="106" width="326" height="492" rx="6" fill="#1e1e1e"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#00a8e8">
+    <text x="42" y="128">CHANNELS</text>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="9" fill="#64748b">
+    <text x="42" y="144">Click once to play</text>
+  </g>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13">
+    <rect x="36" y="152" width="314" height="28" rx="4" fill="#00a8e8"/>
+    <text x="46" y="170" fill="#000000" font-weight="bold">001. ★ DD National</text>
+
+    <g fill="#f1f5f9">
+      <text x="46" y="204">002.    DD News</text>
+      <text x="46" y="234">003.    DD Sports</text>
+      <text x="46" y="264">004. ★ DD India</text>
+      <text x="46" y="294">005.    DD Bharati</text>
+      <text x="46" y="324">006.    DD Kisan</text>
+      <text x="46" y="354">007.    ABP News</text>
+      <text x="46" y="384">008.    India Today</text>
+      <text x="46" y="414">009.    Zee TV</text>
+      <text x="46" y="444">010.    Sony Entertainment</text>
+      <text x="46" y="474">011.    Star Sports 1</text>
+      <text x="46" y="504">012.    Radio Mirchi</text>
+      <text x="46" y="534">013.    Pogo</text>
+      <text x="46" y="564">014.    Discovery India</text>
+      <text x="46" y="594">015.    Sansani</text>
+    </g>
+  </g>
+  <rect x="344" y="154" width="6" height="72" rx="3" fill="#00a8e8"/>
+
+  <!-- player -->
+  <rect x="368" y="106" width="794" height="432" rx="6" fill="url(#screen)" stroke="#1e1e1e"/>
+  <rect x="368" y="106" width="794" height="432" rx="6" fill="url(#halo)"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="386" y="124" width="62" height="22" rx="11" fill="#ef4444"/>
+    <text x="417" y="139" font-size="11" font-weight="bold" text-anchor="middle" fill="#ffffff">● LIVE</text>
+    <circle cx="765" cy="322" r="46" fill="#00a8e8" fill-opacity="0.20" stroke="#00a8e8" stroke-width="2"/>
+    <path d="M752 296 L790 322 L752 348 Z" fill="#00a8e8"/>
+    <text x="765" y="404" font-size="13" text-anchor="middle" fill="#94a3b8">Embedded VLC video output — double-click for Full Screen</text>
+    <text x="765" y="428" font-size="11" text-anchor="middle" fill="#475569">Mouse wheel over video adjusts volume</text>
+  </g>
+  <rect x="368" y="526" width="794" height="72" fill="#181818"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="386" y="552" font-size="12" font-weight="bold" fill="#00a8e8">Now Playing: 001. DD National</text>
+    <text x="386" y="574" font-size="11" fill="#94a3b8">Playing 001 — DD National</text>
+    <text x="1138" y="552" font-size="11" font-weight="bold" text-anchor="end" fill="#ef4444">● LIVE</text>
+  </g>
+
+  <!-- big remote buttons -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <rect x="30" y="612" width="106" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="83" y="638" fill="#f1f5f9">⏮ CH -</text>
+    <rect x="146" y="612" width="164" height="42" rx="5" fill="#1f6f8b"/>
+    <text x="228" y="638" fill="#ffffff">▶ Play / ⏸ Pause</text>
+    <rect x="320" y="612" width="106" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="373" y="638" fill="#f1f5f9">⏭ CH +</text>
+    <rect x="436" y="612" width="80" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="476" y="638" fill="#f1f5f9">■ Stop</text>
+    <rect x="526" y="612" width="112" height="42" rx="5" fill="#8b6914"/>
+    <text x="582" y="638" fill="#ffffff">★ Favorited</text>
+    <rect x="648" y="612" width="96" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="696" y="638" fill="#f1f5f9">Aspect 16:9</text>
+    <rect x="754" y="612" width="86" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="797" y="638" fill="#f1f5f9">Timer Off</text>
+    <rect x="850" y="612" width="92" height="42" rx="5" fill="#2b3a4a"/>
+    <text x="896" y="638" fill="#f1f5f9">🔊 Mute</text>
+    <rect x="952" y="612" width="100" height="10" rx="5" fill="#333333"/>
+    <rect x="952" y="612" width="80" height="10" rx="5" fill="#00a8e8"/>
+    <rect x="1062" y="612" width="110" height="42" rx="5" fill="#00a8e8"/>
+    <text x="1117" y="638" fill="#000000">⛶ Full Screen</text>
+  </g>
+
+  <rect x="18" y="666" width="1164" height="36" fill="#0d0d0d"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="10">
+    <text x="36" y="688" fill="#94a3b8">Ready — click a channel or press Enter</text>
+    <text x="1164" y="688" text-anchor="end" fill="#64748b">↑↓ Browse   Enter Play   N/P CH ±   F Full   M Mute</text>
+  </g>
+</svg>

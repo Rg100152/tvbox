@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="tvbox GitHub banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="55%" stop-color="#121212"/>
+      <stop offset="100%" stop-color="#0d1b24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#00a8e8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#00a8e8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00c8ff"/>
+      <stop offset="100%" stop-color="#0080b8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <path d="M0 330 L1200 270 L1200 360 L0 360 Z" fill="#0a1016" opacity="0.85"/>
+  <path d="M0 330 L1200 270" stroke="#00a8e8" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- logo mark -->
+  <g transform="translate(70,70)">
+    <rect width="170" height="170" rx="30" fill="#121212" stroke="#00a8e8" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="18" y="20" width="134" height="90" rx="10" fill="#1e1e1e" stroke="url(#cyan)" stroke-width="4"/>
+    <rect x="28" y="30" width="114" height="70" rx="5" fill="#080d12"/>
+    <path d="M72 42 L108 65 L72 88 Z" fill="#00a8e8"/>
+    <circle cx="44" cy="132" r="6" fill="#00a8e8"/>
+    <circle cx="66" cy="132" r="5" fill="#475569"/>
+    <circle cx="84" cy="132" r="5" fill="#475569"/>
+    <text x="85" y="164" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="bold" fill="#f1f5f9">tvbox</text>
+  </g>
+
+  <!-- headline -->
+  <text x="290" y="126" font-family="DejaVu Sans, Arial, sans-serif" font-size="76" font-weight="bold" fill="#f1f5f9">tvbox</text>
+  <text x="292" y="166" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#00a8e8">1000+ Free-to-Air Live TV Channels</text>
+  <text x="292" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#94a3b8">Favorites • Custom M3U • Smart-TV remote controls • Linux optimized</text>
+
+  <!-- badges -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold">
+    <rect x="292" y="224" width="146" height="34" rx="17" fill="#00a8e8" fill-opacity="0.16" stroke="#00a8e8"/>
+    <text x="365" y="246" text-anchor="middle" fill="#00a8e8">&lt; 45MB RAM</text>
+
+    <rect x="450" y="224" width="158" height="34" rx="17" fill="#1e1e1e" stroke="#334155"/>
+    <text x="529" y="246" text-anchor="middle" fill="#f1f5f9">Python + VLC</text>
+
+    <rect x="620" y="224" width="220" height="34" rx="17" fill="#1e1e1e" stroke="#334155"/>
+    <text x="730" y="246" text-anchor="middle" fill="#f1f5f9">Linux • Windows • macOS</text>
+  </g>
+
+  <text x="1130" y="318" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#94a3b8">Developed by Raj Gautam (Open Source Lover)</text>
+</svg>
